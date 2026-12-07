@@ -1,12 +1,12 @@
 {
   "name": "zernio",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Zernio social media API: schedule and publish posts across 18 platforms, manage the unified inbox (DMs and comments), run ads on 9 ad networks, track conversions, and read analytics. Uses Zernio's hosted MCP server with OAuth sign-in.",
   "mcpServers": {
     "zernio": {
       "type": "http",
-      "url": "https://mcp.zernio.com/mcp",
-      "description": "Official Zernio MCP server (hosted, streamable HTTP). Authorizes via OAuth on first use: Gemini CLI opens a browser to sign in to Zernio. No API key or local install required."
+      "url": "https://mcp.zernio.com/v2/mcp",
+      "description": "Official Zernio MCP server on API v2 (hosted, streamable HTTP). Authorizes via OAuth on first use: Gemini CLI opens a browser to sign in to Zernio. No API key or local install required."
     }
   },
   "contextFileName": "GEMINI.md"
