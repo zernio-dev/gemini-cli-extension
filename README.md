@@ -1,6 +1,6 @@
 # Zernio extension for Gemini CLI
 
-Schedule, publish and analyze social media across 18 platforms (Instagram, TikTok, X, LinkedIn, Facebook, YouTube, Threads, Pinterest, Bluesky, Google Business, Snapchat, WhatsApp, Telegram, Discord, Slack and more) from Gemini CLI, plus a unified inbox, ads on 9 ad networks, conversion tracking and analytics. Powered by Zernio's hosted MCP server (300+ tools).
+Schedule, publish and analyze social media across 18 platforms (Instagram, TikTok, X, LinkedIn, Facebook, YouTube, Threads, Pinterest, Bluesky, Google Business, Snapchat, WhatsApp, Telegram, Discord, Slack and more) from Gemini CLI, plus a unified inbox, paid ads, conversion tracking, analytics and white-label creator campaigns. Powered by our hosted MCP server.
 
 ## Install
 
@@ -20,6 +20,7 @@ No Zernio account yet? Create one during sign-in at https://zernio.com.
 - "Show my unread Instagram DMs"
 - "What's the best time to post this week?"
 - "List my active Meta ad campaigns and their spend"
+- "Create a $1 CPM creator campaign for TikTok and Reels under this user's profile and review pending clips"
 
 ## How it works
 
