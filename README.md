@@ -30,21 +30,20 @@ Network endpoints: `mcp.zernio.com` (MCP and OAuth) and `zernio.com` (sign-in). 
 
 ### API key instead of OAuth
 
-For headless use, add the server with an API key in `~/.gemini/settings.json`:
+For headless use with API v2, configure a separate server in `~/.gemini/settings.json`. The bundled OAuth server still uses API v1. On the v2 server, use `search_operations` and `call_operation` to discover and run operations.
 
 ```json
 {
   "mcpServers": {
-    "zernio": {
-      "type": "http",
-      "url": "https://mcp.zernio.com/mcp",
-      "headers": { "Authorization": "Bearer sk_your_key" }
+    "zernio-v2": {
+      "httpUrl": "https://mcp.zernio.com/v2/mcp",
+      "headers": { "Authorization": "Bearer $ZERNIO_API_KEY" }
     }
   }
 }
 ```
 
-Create a key at https://zernio.com/dashboard/api-keys.
+Set `ZERNIO_API_KEY` in your environment using a key from https://zernio.com/dashboard/api-keys.
 
 ## Links
 
